@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CRIM Grant Application Form 2024</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        .header-blue {
+            width: 100%;
+            text-align: right;
+            background-color: #ADD8E6;
+            padding: 5px;
+            margin-bottom: 10px;
+        }
+        .logo-table {
+            width: 100%;
+            margin-bottom: 20px;
+        }
+        .form-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+        .form-table th {
+            background-color: #005B85;
+            color: white;
+            text-align: left;
+            padding: 8px;
+        }
+        .form-table td {
+            padding: 8px;
+            border: 1px solid #ddd;
+        }
+        .inner-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        .inner-table th {
+            background-color: #e0e0e0;
+        }
+        .inner-table th, .inner-table td {
+            border: 1px solid #ddd;
+            padding: 5px;
+        }
+        input[type="text"], input[type="date"], input[type="email"], input[type="tel"] {
+            width: 100%;
+            padding: 5px;
+            box-sizing: border-box;
+        }
+        textarea {
+            width: 100%;
+            padding: 5px;
+            box-sizing: border-box;
+            min-height: 80px;
+        }
+        .checkbox-group {
+            margin: 5px 0;
+        }
+        .checkbox-group label {
+            display: block;
+            margin: 3px 0;
+        }
+        h4 {
+            margin: 10px 0 5px 0;
+        }
+        em {
+            font-style: italic;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="header-blue">CRIM/Grant Application Form /V2-Nov 2024</div>
+    
+    <table class="logo-table">
+        <tr>
+            <td style="width: 150px;">
+                <img src="AIU_Logo_Official-01.png" alt="AIU LOGO" width="150">
+            </td>
+            <td>
+                Centre for Research & <br>
+                Innovation Management [CRIM]<br>
+                Albukhary International University
+            </td>
+        </tr>
+    </table>
+    
+    <!-- Section A -->
+    <table class="form-table">
+        <tr>
+            <th colspan="2">A. APPLICATION DETAILS</th>
+        </tr>
+        <tr>
+            <td style="width: 30%;">1. Title of Proposed Research project:</td>
+            <td><input type="text" name="title"></td>
+        </tr>
+        <tr>
+            <td>2. Type of Grant</td>
+            <td>
+               <div class="checkbox-group">
+    <label><input type="radio" name="grantType" value="Social Innovation Grant"> Social Innovation Grant</label>
+    <label><input type="radio" name="grantType" value="High Impact Community Engagement Grant"> High Impact Community Engagement Grant</label>
+    <label><input type="radio" name="grantType" value="Social Business SEED Grant"> Social Business SEED Grant</label>
+    <label><input type="radio" name="grantType" value="Publication Grant"> Publication Grant</label>
+    <label><input type="radio" name="grantType" value="Matching-Grant"> Matching-Grant</label>
+</div>
+
+            </td>
+        </tr>
+    </table>
+    
+    <!-- Section B -->
+    <table class="form-table">
+        <tr>
+            <th colspan="4">B. PROJECT LEADER DETAILS</th>
+        </tr>
+        <tr>
+            <td style="width: 25%;">1. Name:</td>
+            <td colspan="3"><input type="text"></td>
+        </tr>
+        <tr>
+            <td>2. Mykad/Passport No:</td>
+            <td><input type="text"></td>
+            <td>3. Staff ID:</td>
+            <td><input type="text"></td>
+        </tr>
+        <tr>
+            <td>4. Position:</td>
+<td colspan="3">
+    <label><input type="radio" name="position" value="Professor"> Professor</label>
+    <label><input type="radio" name="position" value="Associate Professor"> Associate Professor</label>
+    <label><input type="radio" name="position" value="Senior Lecturer"> Senior Lecturer</label><br>
+    <label><input type="radio" name="position" value="Lecturer"> Lecturer</label>
+    <label><input type="radio" name="position" value="Others"> Others (Please state): <input type="text" name="otherPosition" style="width: 200px;"></label>
+</td>
+
+
+        </tr>
+        <tr>
+            <td>5. School/Centre:</td>
+            <td colspan="3"><input type="text"></td>
+        </tr>
+        <tr>
+            <td>6. Office Phone No:</td>
+            <td><input type="tel"></td>
+            <td>7. Mobile Phone No:</td>
+            <td><input type="tel"></td>
+        </tr>
+        <tr>
+            <td>8. E-mail Address:</td>
+            <td colspan="3"><input type="email"></td>
+        </tr>
+        <tr>
+            <td>9. Academic Qualification/ Highest Professional Qualification:</td>
+            <td colspan="3"><input type="text"></td>
+        </tr>
+        <tr>
+            <td>10. Employment:</td>
+           <td colspan="3">
+    <label><input type="radio" name="employment" value="Permanent"> Permanent</label>
+    <label><input type="radio" name="employment" value="Contract"> Contract</label>
+    &nbsp; Contract expiry date: <input type="date" id="contractExpiry" disabled>
+</td>
+
+        </tr>
+        <tr>
+            <td>11. Date of Appointment to Academic Position:</td>
+            <td colspan="3"><input type="date"></td>
+        </tr>
+        <tr>
+            <td colspan="4">
+                <strong>12. List of Publications (in 3 years):</strong> <br>
+                <em>*Please attach front page of publication</em>
+                <br><br>
+                <table class="inner-table">
+                    <tr>
+                        <th>No.</th>
+                        <th>Title</th>
+                        <th>Role<br>(Corresponding author / Co-author)</th>
+                        <th>ISI / Scopus / Non Indeks</th>
+                        <th>Quartile</th>
+                        <th>Status<br>(Accepted / Submitted)</th>
+                        <th>Year of Publication</th>
+                    </tr>
+                    <tr>
+                        <td>1.</td>
+                        <td><input type="text"></td>
+                        <td><input type="text"></td>
+                        <td><input type="text"></td>
+                        <td><input type="text"></td>
+                        <td><input type="text"></td>
+                        <td><input type="text"></td>
+                    </tr>
+                    <tr>
+                        <td>2.</td>
+                        <td><input type="text"></td>
+                        <td><input type="text"></td>
+                        <td><input type="text"></td>
+                        <td><input type="text"></td>
+                        <td><input type="text"></td>
+                        <td><input type="text"></td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+    
+    <!-- Section C -->
+    <table class="form-table">
+        <tr>
+            <th colspan="2">C. RESEARCH INFORMATION</th>
+        </tr>
+        <tr>
+            <td style="width: 30%;">1. Research Field:</td>
+            <td><input type="text"></td>
+        </tr>
+        <tr>
+            <td>2. Research Duration:</td>
+            <td><input type="text"></td>
+        </tr>
+        <tr>
+            <td>3. Start Date:</td>
+            <td><input type="date"></td>
+        </tr>
+        <tr>
+            <td>4. End Date:</td>
+            <td><input type="date"></td>
+        </tr>
+        <tr>
+            <td>5. Research Location:</td>
+            <td><input type="text"></td>
+        </tr>
+        <tr>
+            <td colspan="2">
+                <strong>6. Other researchers involved in the project (including post-graduate):</strong><br>
+                <em>*Please attach CV of each researcher according to the format provided</em><br><br>
+                <table class="inner-table">
+                    <tr>
+                        <th>No.</th>
+                        <th>Name / Position</th>
+                        <th>Staff ID / Matric Number</th>
+                        <th>School / Centre</th>
+                        <th>Academic Qualifications / Designation / Field of Study</th>
+                        <th>Signature</th>
+                    </tr>
+                    <tr>
+                        <td>1.</td>
+                        <td><input type="text"></td>
+                        <td><input type="text"></td>
+                        <td><input type="text"></td>
+                        <td><input type="text"></td>
+                        <td><input type="text"></td>
+                    </tr>
+                    <tr>
+                        <td>2.</td>
+                        <td><input type="text"></td>
+                        <td><input type="text"></td>
+                        <td><input type="text"></td>
+                        <td><input type="text"></td>
+                        <td><input type="text"></td>
+                    </tr>
+                    <tr>
+                        <td>3.</td>
+                        <td><input type="text"></td>
+                        <td><input type="text"></td>
+                        <td><input type="text"></td>
+                        <td><input type="text"></td>
+                        <td><input type="text"></td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+    
+    <!-- Section D -->
+    <table class="form-table">
+        <tr>
+            <th colspan="2">D. RESEARCH PROPOSAL EXECUTIVE SUMMARY</th>
+        </tr>
+        <tr>
+            <td colspan="2">
+                Executive summary of research background, literature review, objectives, research methodology,
+                research plan and expected outcomes of the research project and future directions) - maximum 300 words
+                <textarea></textarea>
+                <div style="text-align: right;"><em>0/300 words</em></div>
+            </td>
+        </tr>
+    </table>
+    
+    <!-- Section E -->
+    <table class="form-table">
+        <tr>
+            <th colspan="2">E. RESEARCH INFORMATION DETAILS</th>
+        </tr>
+        <tr>
+            <td colspan="2">
+                1. Research background including hypothesis/research questions and literature review
+                <textarea></textarea>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2">
+                <h4>2. Past relevant research <em>(please attach, if necessary)</em></h4>
+                <table class="inner-table">
+                    <tr>
+                        <th>Title of research</th>
+                        <th>Name of grant</th>
+                        <th>Position role</th>
+                        <th>Duration</th>
+                        <th>Start date</th>
+                        <th>End date</th>
+                    </tr>
+                    <tr>
+                        <td><input type="text"></td>
+                        <td><input type="text"></td>
+                        <td><input type="text"></td>
+                        <td><input type="text"></td>
+                        <td><input type="date"></td>
+                        <td><input type="date"></td>
+                    </tr>
+                    <tr>
+                        <td><input type="text"></td>
+                        <td><input type="text"></td>
+                        <td><input type="text"></td>
+                        <td><input type="text"></td>
+                        <td><input type="date"></td>
+                        <td><input type="date"></td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2">
+                <h4>3. Research objective(s)</h4>
+                <textarea></textarea>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2">
+                <h4>4. Research methodology</h4>
+                <h4>a. Description of methodology</h4>
+                <textarea></textarea>
+                <h4>b. Milestones and dates</h4>
+                <table class="inner-table">
+                    <tr>
+                        <th>Task</th>
+                        <th>Start Date</th>
+                        <th>End Date</th>
+                    </tr>
+                    <tr>
+                        <td><input type="text"></td>
+                        <td><input type="date"></td>
+                        <td><input type="date"></td>
+                    </tr>
+                    <tr>
+                        <td><input type="text"></td>
+                        <td><input type="date"></td>
+                        <td><input type="date"></td>
+                    </tr>
+                    <tr>
+                        <td><input type="text"></td>
+                        <td><input type="date"></td>
+                        <td><input type="date"></td>
+                    </tr>
+                </table>
+                <h4>c. Flow chart of research activities <em>(Please attach)</em></h4>
+                <input type="file">
+                <h4>d. Gantt chart of research activities <em>(Please attach)</em></h4>
+                <input type="file">
+            </td>
+        </tr>
+    </table>
+    
+    <!-- Section F -->
+    <table class="form-table">
+        <tr>
+            <th colspan="2">F. EXPECTED RESEARCH RESULTS/OUTCOMES</th>
+        </tr>
+        <tr>
+            <td colspan="2">
+                <h4>1. Research publications <em>(Please state the expected date of publication in journals).</em></h4>
+                <textarea></textarea>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2">
+                <h4>2. New theories/New findings/Knowledge/Invention/Innovation.</h4>
+                <textarea></textarea>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2">
+                <h4>3. Specific or potential applications</h4>
+                <textarea></textarea>
+            </td>
+        </tr>
+    </table>
+    
+    <!-- Section G -->
+    <table class="form-table">
+        <tr>
+            <th colspan="2">G. ETHICS CLEARANCE</th>
+        </tr>
+        <tr>
+            <td style="width: 30%;">4. Does the project need to obtain ethical clearance due to the use of human, animal, GMO and LMO?</td>
+           <td>
+    <label><input type="radio" name="ethicsRequired" value="Yes"> Yes</label>
+    <label><input type="radio" name="ethicsRequired" value="No"> No</label>
+</td>
+
+        </tr>
+        <tr>
+            <td>5. If Yes, does the project obtained ethical clearance?</td>
+            <td>
+    <label><input type="radio" name="ethicsRequired" value="Yes"> Yes</label>
+    <label><input type="radio" name="ethicsRequired" value="No"> No</label>
+</td>
+
+        </tr>
+    </table>
+    
+    <!-- Section H -->
+    <table class="form-table">
+        <tr>
+            <th colspan="2">H. BUDGET</th>
+        </tr>
+        <tr>
+            <td colspan="2">
+                Please indicate the estimated budget for the research and details of expenditure (provide justification).<br>
+                [Financing vot details can be referred to the AIU Research Grant Guidelines]
+                <table class="inner-table">
+                    <tr>
+                        <th>Budget Details</th>
+                        <th>Amount (RM)</th>
+                    </tr>
+                    <tr>
+                        <td><strong>VOT 11000 (Wages and Allowances)</strong> Salary and Wages (Research Assistant/Enumerator)</td>
+                        <td><input type="text"></td>
+                    </tr>
+                    <tr>
+                        <td><strong>VOT 21000 (Travel and Transportation)</strong> Travel expenses and transportation<br>
+                        <textarea placeholder="Details & Justification:" rows="2"></textarea></td>
+                        <td><input type="text"></td>
+                    </tr>
+                    <tr>
+                        <td><strong>VOT 24000 (Rental)</strong> Rental<br>
+                        <textarea placeholder="Details & Justification" rows="2"></textarea></td>
+                        <td><input type="text"></td>
+                    </tr>
+                    <tr>
+                        <td><strong>VOT 27000 (Research Material Supplies)</strong> Research materials and materials for repair and maintenance<br>
+                        <textarea placeholder="Details & Justification:" rows="2"></textarea></td>
+                        <td><input type="text"></td>
+                    </tr>
+                    <tr>
+                        <td><strong>VOT 28000 (Minor Repairs and Modifications)</strong> Maintenance and minor repair services<br>
+                        <textarea placeholder="Details & Justification:" rows="2"></textarea></td>
+                        <td><input type="text"></td>
+                    </tr>
+                    <tr>
+                        <td><strong>VOT 29000 (Services)</strong> Professional services, hospitality, and other services<br>
+                        <textarea placeholder="Details & Justification:" rows="2"></textarea></td>
+                        <td><input type="text"></td>
+                    </tr>
+                    <tr>
+                        <td><strong>VOT 35000 (Accessories and Small Equipment)</strong> Equipment and accessories<br>
+                        <strong>Item 1</strong>: <input type="text"><br>
+                        <textarea placeholder="Justification:" rows="2"></textarea></td>
+                        <td><input type="text"></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Item 2</strong>: <input type="text"><br>
+                        <textarea placeholder="Justification:" rows="2"></textarea></td>
+                        <td><input type="text"></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Item 3</strong>: <input type="text"><br>
+                        <textarea placeholder="Justification:" rows="2"></textarea></td>
+                        <td><input type="text"></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Item 4</strong>: <input type="text"><br>
+                        <textarea placeholder="Justification:" rows="2"></textarea></td>
+                        <td><input type="text"></td>
+                    </tr>
+                    <tr>
+                        <td><strong>TOTAL PROPOSED BUDGET (RM)</strong></td>
+                        <td><input type="text" readonly></td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+    
+    <!-- Section I -->
+    <table class="form-table">
+        <tr>
+            <th colspan="2">I. APPLICANT DECLARATION</th>
+        </tr>
+        <tr>
+            <td colspan="2">
+                I hereby declare:<br><br>
+                All information stated herein is true. The funder has the right to reject or withdraw the offer without prior notice if there is any inaccurate information given
+                     <h4>  Applicant's signature<em>(Please attach)</em></h4>
+                     <input type="file">
+                    Date: <input type="date">
+                </div>
+            </td>
+        </tr>
+    </table>
+    
+    <!-- Section J -->
+    <table class="form-table">
+        <tr>
+            <th colspan="2">J. HEAD OF DEPARTMENT (HOD) / DEAN'S APPROVAL</th>
+        </tr>
+        <tr>
+            <td colspan="2">
+                I support / decline the research grant application, with justification:<br>
+                <textarea></textarea>
+                     <h4> HOD/Dean's signature<em>(Please attach)</em></h4>
+                     <input type="file">
+                    Date: <input type="date">
+                </div>
+            </td>
+        </tr>
+    </table>
+    
+    <!-- Section K -->
+    <table class="form-table">
+        <tr>
+            <th colspan="2">K. DIRECTOR OF CENTRE FOR RESEARCH AND INNOVATION MANAGEMENT (CRIM) APPROVAL</th>
+        </tr>
+        <tr>
+            <td colspan="2">
+                I support / decline the research grant application, with justification:<br>
+                <textarea></textarea>
+                     <h4>  Director's signature<em>(Please attach)</em></h4>
+                <input type="file">
+                    Date: <input type="date">
+                </div>
+            </td>
+        </tr>
+    </table>
+    <form id="myForm" class="submit-section">
+    <button type="submit" id="submitBtn">Submit</button>
+     <div id="formMessage"></div>
+    </form>
+    <script>
+document.getElementById("myForm").addEventListener("submit", function(e) {
+    e.preventDefault(); // Prevent default form submission
+
+    // Define required fields (add more as needed)
+    const requiredFields = [
+        'input[name="title"]',
+        'input[type="text"]',
+        'input[type="email"]',
+        'input[type="tel"]',
+        'textarea'
+    ];
+
+    let isValid = true;
+
+    requiredFields.forEach(selector => {
+        const fields = document.querySelectorAll(selector);
+        fields.forEach(field => {
+            if (!field.value.trim()) {
+                isValid = false;
+            }
+        });
+    });
+
+    const messageDiv = document.getElementById("formMessage");
+    messageDiv.style.marginTop = "10px";
+    messageDiv.style.fontWeight = "bold";
+
+    if (!isValid) {
+        messageDiv.style.color = "red";
+        messageDiv.textContent = "Please fill up the form.";
+    } else {
+        messageDiv.style.color = "green";
+        messageDiv.textContent = "Form submitted successfully!";
+    }
+});
+</script>
+
+   
+
+</body>
+</html>
+
+
+
+
+
+
+
